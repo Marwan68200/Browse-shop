@@ -1,0 +1,103 @@
+.connexion-container {
+    background: var(--primary-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    max-width: 480px;
+    margin: 65px auto 0 auto;
+    padding: 38px 36px 32px 36px;
+    color: var(--text-color);
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.connexion-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.connexion-container label {
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: var(--text-color);
+    font-size: 1.13em;
+}
+.connexion-container input[type="email"],
+.connexion-container input[type="password"],
+.connexion-container input[type="text"] {
+    border: 1.5px solid var(--secondary-color);
+    border-radius: var(--radius);
+    padding: 13px 14px;
+    font-size: 1.12em;
+    background: #f9fafe;
+    margin-bottom: 8px;
+    color: #0a2540;
+    transition: border-color 0.2s;
+    width: 100%;
+    box-sizing: border-box;
+}
+.connexion-container input[type="email"]:focus,
+.connexion-container input[type="password"]:focus,
+.connexion-container input[type="text"]:focus {
+    border-color: var(--accent-color);
+    outline: none;
+}
+.connexion-container button[type="submit"] {
+    background: var(--accent-color);
+    color: var(--text-color);
+    font-weight: bold;
+    padding: 13px 0;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-size: 1.13em;
+    margin-top: 8px;
+    transition: background 0.21s;
+    width: 100%;
+}
+.connexion-container button[type="submit"]:hover {
+    background: var(--secondary-color);
+}
+.connexion-container .links {
+    text-align: center;
+    margin-top: 10px;
+}
+.connexion-container .links a {
+    color: #d4e1ff;
+    text-decoration: underline;
+    margin: 0 10px;
+    font-size: 1.08em;
+    cursor: pointer;
+}
+.connexion-container .links a:hover {
+    color: var(--text-color);
+    text-decoration: underline wavy;
+}
+.connexion-container .message {
+    text-align: center;
+    color: #ffd9bf;
+    background: var(--secondary-color);
+    padding: 11px 0;
+    border-radius: var(--radius);
+    margin-bottom: 13px;
+    font-size: 1.07em;
+}
+.onglet-switch {
+    text-align: center;
+    margin-bottom: 26px;
+    font-size: 1.21em;
+}
+.onglet-switch a {
+    color: #d4e1ff;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+.onglet-switch a.active {
+    color: var(--text-color);
+    border-bottom: 3px solid var(--accent-color);
+    cursor: default;
+}
+.hidden { display: none; }

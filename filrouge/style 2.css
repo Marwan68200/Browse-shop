@@ -1,0 +1,139 @@
+h2 {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  font-size: 22px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.panier {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 15px;
+}
+
+.menu2 {
+  margin: 0 15px;
+}
+
+.accueil {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.produit img {
+  max-width: 100%;
+  height: 150px;
+}
+
+.produit h3 {
+  margin: 10px 0;
+}
+
+copyright {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #3b6391;
+  color: white;
+  text-align: center;
+  padding: 10px 5px;
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+
+copyright p {
+  margin: 0;
+  font-size: 7px;
+  line-height: 1.2;
+}
+
+copyright a {
+  color: white;
+  text-decoration: none;
+  font-size: 8px;
+  transition: all 0.3s ease;
+}
+
+copyright a:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+copyright .social-icons {
+  margin-top: 5px;
+}
+
+copyright .social-icons a {
+  margin: 0 5px;
+  font-size: 10px;
+}
+
+copyright .partners {
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+copyright .partners img {
+  height: 50px;
+  transition: transform 0.3s;
+}
+
+copyright .partners img:hover {
+  transform: scale(1.1);
+  background-color: #0d6efd;
+  box-shadow: 0 0 30px rgba(10, 37, 64, 0.4);
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.partners {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.partners img {
+  height: 50px;
+  transition: transform 0.3s;
+}
+
+.panier-section {
+  padding: 20px;
+}
+
+.panier-section h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.panier-liste {
+  display: flex;
+  flex-direction: column;
+}
+
+.panier-item img {
+  width: 100px;
+  margin-right: 15px;
+}
+
+.btn-commander:hover {
+  background: #084298;
+}
